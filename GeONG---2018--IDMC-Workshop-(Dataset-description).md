@@ -37,7 +37,7 @@ The IDU dataset is a subset of the Global Internal Displacement Database [(GIDD)
 |	subcategory	|	displacement figure qualifier 	|
 |	type	|	Hazard type according to EM-DAT	|
 |	subtype	|	Hazard Sub-type according to EM-DAT	|
-|	standard_popup_text	|	Text containing the description of the displacement fact and other elements. This text contains the link to the source to the original source of the displacement figure.	|
+|	standard_popup_text	|	Text containing the description of the displacement fact and other elements. This text contains the link to the source to the original source of the displacement figure (See image below). ![Description](https://user-images.githubusercontent.com/7645083/47610270-649cbd80-da51-11e8-92d3-cf49c08a44a6.PNG)	|
 |	standard_info_text	|	Short text describing the country, displacement figure and date displacement.	|
 
 IDMC's hazard typologies are described below:
