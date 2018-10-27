@@ -6,7 +6,7 @@ The IDU database aims to provide comprehensive information on internal displacem
 * Displacement associated with sudden-onset natural hazard-related disasters; and
 * Displacement associated with development induce development.
 ![](https://user-images.githubusercontent.com/7645083/47609900-1931e180-da48-11e8-8efe-480ba683498f.PNG)
-##  IDU endpoint and how to open the dataset
+##  Getting data
  
 * Data end-point ( [IDU LINK ](https://backend.idmcdb.org/data/idus_view_flat?xh=csv)). You can visualize the data in our [website](http://www.internal-displacement.org/)
 * If you can't open the file, change the data extension to *.csv
