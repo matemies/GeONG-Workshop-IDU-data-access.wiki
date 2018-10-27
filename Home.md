@@ -5,7 +5,7 @@ The IDU database aims to provide comprehensive information on internal displacem
 * Internal displacement associated with conflict and generalized violence;
 * Displacement associated with sudden-onset natural hazard-related disasters; and
 * Displacement associated with development induce development.
-
+![](https://user-images.githubusercontent.com/7645083/47609900-1931e180-da48-11e8-8efe-480ba683498f.PNG)
 ##  IDU endpoint and how to open the dataset
  
 * Data end-point ( [IDU LINK ](https://backend.idmcdb.org/data/idus_view_flat?xh=csv)). You can visualize the data in our [website](http://www.internal-displacement.org/)
@@ -40,5 +40,7 @@ The IDU dataset is a subset of the Global Internal Displacement Database [(GIDD)
 |	standard_popup_text	|	Text containing the description of the displacement fact and other elements. This text contains the link to the source to the original source of the displacement figure.	|
 |	standard_info_text	|	Short text describing the country, displacement figure and date displacement.	|
 
+IDMC's hazard typologies are described below:
 
+![](https://user-images.githubusercontent.com/7645083/47610027-5b105700-da4b-11e8-8200-7073e08218b3.png)
 
