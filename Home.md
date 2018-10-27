@@ -11,9 +11,11 @@ The IDU database aims to provide comprehensive information on internal displacem
 * Data end-point ( [IDU LINK ](https://backend.idmcdb.org/data/idus_view_flat?xh=csv)). You can visualize the data in our [website](http://www.internal-displacement.org/)
 * If you can't open the file, change the data extension to *.csv
 
-##  Dataset descrition
+##  Dataset description
 
-The IDU data set is a subset of the Global Internal Displacement Database [(GIDD)](http://www.internal-displacement.org/database/displacement-data) that displays new displacement flows reported in the last month.
+The IDU dataset is a subset of the Global Internal Displacement Database [(GIDD)](http://www.internal-displacement.org/database/displacement-data) that displays new displacement flows reported in the last month.
+
+
 |	Field Name	|	Description	|
 |	-------------	|	-------------	|
 |	id	|	ID	|
@@ -28,17 +30,15 @@ The IDU data set is a subset of the Global Internal Displacement Database [(GIDD
 |	displacement_start_date	|	Start date of displacement	|
 |	displacement_end_date	|	This date describes the estimated date when displacement stoped or stope being reported, please notice that is not an indicator of IDP's reaching durable solutions.	|
 |	year	|	Year of displacement 	|
-|	event_name	|	Related with disasters, the Local or international name of the hazard (e.g. Tropical Storm Haiyan)	|
+|	event_name	|	Related with disasters, the local or international name of the event (e.g. Tropical Storm Haiyan)	|
 |	event_start_date	|	Start date of the hazard. This date is associated with the type of hazard monitored, in the case of Hurricanes is related to the formation of the storm.	|
 |	event_end_date	|	End date of the hazard evet	|
 |	category	|	Hazard category (Weather related, Geophysical)	|
 |	subcategory	|	displacement figure qualifier 	|
 |	type	|	Hazard type according to EM-DAT	|
 |	subtype	|	Hazard Sub-type according to EM-DAT	|
-|	standard_popup_text	|	Text containing the description of  the displacement fact and other elements. This text contains the link to the source to the original source of the displacement figure.	|
-|	standard_info_text	|	Short text describing the country, displacement figure and date f displacement.	|
-
-
+|	standard_popup_text	|	Text containing the description of the displacement fact and other elements. This text contains the link to the source to the original source of the displacement figure.	|
+|	standard_info_text	|	Short text describing the country, displacement figure and date displacement.	|
 
 
 
