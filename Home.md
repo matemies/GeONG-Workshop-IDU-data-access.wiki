@@ -1,4 +1,7 @@
+
 # IDMC - Internal Displacement Update (IDU) dataset
+GeONG   2018  IDMC Workshop (Dataset description)
+
 
 The IDU database aims to provide comprehensive information on internal displacement worldwide. It covers all countries and territories for which IDMC has obtained data on situations of internal displacement, and provides data on new displacement flows as a result of situations of:
 
