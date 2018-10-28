@@ -17,4 +17,4 @@ Answer the following questions using our dataset
 * What are the most common type of hazards that generate internal displacement?
 
 ![demo](https://user-images.githubusercontent.com/7645083/47622365-9f136280-db04-11e8-88d9-59fe52d215d9.PNG)
-[bit.ly/IDU_APP](See: https://matemies.maps.arcgis.com/apps/webappviewer/index.html?id=0ec3c80da05046648900240b35b3728f)
+[https://matemies.maps.arcgis.com/apps/webappviewer/index.html?id=0ec3c80da05046648900240b35b3728f](See: bit.ly/IDU_APP)
