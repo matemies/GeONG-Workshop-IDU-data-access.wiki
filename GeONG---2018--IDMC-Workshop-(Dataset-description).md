@@ -5,6 +5,8 @@ The IDU database aims to provide comprehensive information on internal displacem
 * Internal displacement associated with conflict and generalized violence;
 * Displacement associated with sudden-onset natural hazard-related disasters; and
 * Displacement associated with development induce development.
+
+
 ![](https://user-images.githubusercontent.com/7645083/47609900-1931e180-da48-11e8-8efe-480ba683498f.PNG)
 available at: [IDMC website](http://www.internal-displacement.org/)
 
