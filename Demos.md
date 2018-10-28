@@ -11,10 +11,5 @@ For the purposes of this workshop, we have prepared two walkthrough exercises to
 
 ## Internal displacement worldwide
 
-* What are the countries that have reported the biggest numbers of displacement in the last month?
-* What are the main drivers of displacement?
-
-## Internal displacement in Afghanistan
-
-1. Download IDU dataset [IDU dataset](bit.ly/IDU_LINK)
-2. 
+* What kind of displacement driver displaced the highest number of people?
+* What are the most common type of hazards that generate internal displacement?
