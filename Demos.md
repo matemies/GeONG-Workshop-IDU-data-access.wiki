@@ -7,14 +7,14 @@ figures, read our [Global Report on Internal Displacement.](http://www.internal-
 
 The Internal Displacement Updates (IDU) dataset provides the latest figures on internal displacement compiled from a plethora of sources and provides different insights to different conflict and disaster-related displacement flows.
 
-For the purposes of this workshop, we have prepared two walkthrough exercises to get familiar with the IDU dataset, using two case studies: Afganistan (Conflict context) and Malaysia (Disaster context).
+For the purposes of this workshop, we have prepared two walkthrough exercises to get familiar with the IDU dataset, using three case studies: General data exploration, Afganistan (Conflict context) and Malaysia (Disaster context).
 
-## Different flows of IDPs in Afganistan
+## Internal displacement worldwide
 
+* What are the countries that have reported the biggest numbers of displacement in the last month?
+* What are the main drivers of displacement?
 
-
-
-What are the countries that have reported the biggest numbers of displacement in the last month?
+## Internal displacement in Afghanistan
 
 1. Download IDU dataset [IDU dataset](bit.ly/IDU_LINK)
 2. 
