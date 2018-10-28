@@ -34,8 +34,8 @@ The IDU dataset is a subset of the Global Internal Displacement Database [(GIDD)
 |	displacement_type	|	Type of displacement driver: Conflict, disasters or development projects	|
 |	qualifier	|	Displacement figure qualifier ( how accurate is the figure)	|
 |	figure	|	Total number of people displaced reported	|
-|	displacement_start_date	|	Start date of displacement	|
-|	displacement_end_date	|	This date describes the estimated date when displacement stoped or stope being reported, please notice that is not an indicator of IDP's reaching durable solutions.	|
+|	displacement_start_date	|	Start date of the New displacement flow	|
+|	displacement_end_date	|	This date describes the estimated date when displacement stopped or it stopped being reported, please notice that it is not an indicator of IDP's reaching durable solutions.	|
 |	year	|	Year of displacement 	|
 |	event_name	|	Related with disasters, the local or international name of the event (e.g. Tropical Storm Haiyan)	|
 |	event_start_date	|	Start date of the hazard. This date is associated with the type of hazard monitored, in the case of Hurricanes is related to the formation of the storm.	|
