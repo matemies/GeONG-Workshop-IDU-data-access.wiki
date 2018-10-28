@@ -1,8 +1,17 @@
-# Exercise 1 
+# Introduction
 
-Data exploration
+IDMC data compiles data and information on internal displacement worldwide. The IDU gives priority to displacement flows that occurred or were reported in stated period. However, due to reliance on third
+party sources, certain entries may include information that refers to an earlier reporting period. For IDMC-validated and peer-reviewed
+figures, read our [Global Report on Internal Displacement.](http://www.internal-displacement.org/global-report) 
 
-# What are the countries that have reported the biggest numbers of displacement in the last month?
+# Data exploration
+
+The Internal Displacement Updates (IDU) dataset provides the latest figures on internal displacement compiled from a plethora of sources and provides different insights to different conflict and disaster-related displacement flows.
+
+For the purposes of this worksop we hve prepared two walkthrough excercies to get familiar with the IDU dataset, using two case studies: Afganistan (Conflict context) and Malasya (Disaster induced displacement).
+
+
+What are the countries that have reported the biggest numbers of displacement in the last month?
 
 1. Download IDU dataset [IDU dataset](bit.ly/IDU_LINK)
 2. 
