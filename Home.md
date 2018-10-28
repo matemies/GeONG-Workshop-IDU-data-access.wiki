@@ -28,7 +28,7 @@ The IDU dataset is a subset of the Global Internal Displacement Database [(GIDD)
 |	id	|	ID	|
 |	country	|	Country or territory name	|
 |	iso3	|	ISO 3166-1 alpha-3 	|
-|	centroid	|	Area approximate where the displacement event was reported	|
+|	centroid	|	Locality where the displacement event was reported	|
 |	latitude	|	Latitude	|
 |	longitude	|	Longitude	|
 |	displacement_type	|	Type of displacement driver: Conflict, disasters or development projects	|
