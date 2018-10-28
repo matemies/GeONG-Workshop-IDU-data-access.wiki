@@ -11,5 +11,7 @@ For the purposes of this workshop, we have prepared two walkthrough exercises to
 
 ## Internal displacement worldwide
 
+Answer the following questions using our dataset 
+
 * What kind of displacement driver displaced the highest number of people?
 * What are the most common type of hazards that generate internal displacement?
